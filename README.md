@@ -1,4 +1,4 @@
-# 🌟 **ASSD** - Developer Portfolio README
+# 🌟 **JOYSTON THANUSH PAIS ** - Developer Portfolio README
 
 <div align="center">
 
